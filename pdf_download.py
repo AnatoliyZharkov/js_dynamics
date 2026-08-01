@@ -23,9 +23,10 @@ def _pdf_targets(src, limit):
         return targets
     for record in iter_records(src):
         site_record_id = record.get('site_record_id')
+        record_id = record.get('record_id')
         if not site_record_id:
             continue
-        targets.append((site_record_id, f"declaration-{site_record_id}.pdf"))
+        targets.append((site_record_id, f"declaration-{site_record_id}-{record_id}.pdf"))
         if len(targets) >= limit:
             break
     return targets

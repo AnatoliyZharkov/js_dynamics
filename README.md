@@ -1,4 +1,7 @@
-Record example:
+You can use **PDF_LIMIT** value in **pdf_download.py** to adjust the amount of pdf files you want to get.
+
+**Record example:**
+```json
 {
     "record_id": "abaz-maxhuni-2026",
     "site_record_id": 41827,
@@ -144,4 +147,5 @@ Record example:
         }
     ],
     "TË DHËNA TË TJERA": []
-},
+}
+```
