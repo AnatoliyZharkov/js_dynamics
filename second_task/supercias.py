@@ -27,8 +27,7 @@ SECTIONS = {
 
 user_agent = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
               "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
-
-free_us_proxy = "http://72.56.75.158:8080"
+free_proxy = "http://72.56.75.158:8080"
 
 log = logging.getLogger("second_parsing_log")
 
@@ -47,7 +46,7 @@ class SuperciasClient:
         self.session = requests.Session()
         self.session.verify = True
         self.session.headers.update({"User-Agent": user_agent, "Accept-Language": "es-EC,es;q=0.9"})
-        self.session.proxies = {"http": free_us_proxy, "https": free_us_proxy}
+        self.session.proxies = {"http": free_proxy, "https": free_proxy}
         self.view_state = None
         self.result_url = RESULT_URLS["societario"]
         self.client_fields = {

@@ -1,4 +1,5 @@
-You can use **PDF_LIMIT** value in **pdf_download.py** to adjust the amount of pdf files you want to get.
+You can use **RUC_ID** value in **main_2.py** to adjust the company you want to parse.
+Use **free_proxy** in case if the website is not working in your country.
 
 **Record example:**
 ```json
